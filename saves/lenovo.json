@@ -1,0 +1,12 @@
+{
+  "profile": {
+    "name": "lenovo"
+  },
+  "balance": 1022027.7927941281,
+  "score": 1,
+  "timeline_idx": 1,
+  "risk": "Saham",
+  "ending": null,
+  "start_ts": 1764829102.268971,
+  "event_pending": false
+}

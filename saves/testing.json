@@ -1,0 +1,12 @@
+{
+  "profile": {
+    "name": "testing"
+  },
+  "balance": 1157382.6746618783,
+  "score": 3,
+  "timeline_idx": 3,
+  "risk": "Saham",
+  "ending": null,
+  "start_ts": 1764830296.7417352,
+  "event_pending": false
+}
